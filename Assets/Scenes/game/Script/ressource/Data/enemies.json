@@ -1,0 +1,55 @@
+{
+    "enemies": [
+        {
+            "id": "1",
+            "name": "Squelette",
+            "sprite": "squelette_ennemie",
+            "isBoss": false,
+            "ailevel": 1,
+            "hp": 35, "mp": 0,
+            "attack": 8, "defense": 4, "speed": 5, "accuracy": 85,
+            "xpReward": 20, 
+            "goldMin": 5, "goldMax": 10,
+            "droprolls" : 1,
+            "nothingChance": 0.4,
+            "drops": [
+                { "itemId": "anneau",   "weight": 30, "minQty": 1, "maxQty": 1 }
+            ]
+        },
+        {
+            "id":"2",
+            "name": "mage maudit",
+            "sprite": "mage_ennemie",
+            "isBoss": false,
+            "ailevel": 2,
+            "hp": 28, "mp": 40,
+            "attack": 12, "defense": 2, "speed": 8, "accuracy": 90,
+            "xpReward": 35,
+            "goldMin": 10, "goldMax": 25,
+            "droprolls" : 1,
+            "nothingChance": 0.3,
+            "drops": [
+                { "itemId": "amulette", "weight": 30, "minQty": 1, "maxQty": 1 }
+            
+            ]
+        },
+        {
+            "id" : "3",
+            "name": "faucheur spectral",
+            "sprite": "faucheur_spectral",
+            "isBoss": false,
+            "ailevel": 3,
+            "hp": 60, "mp": 0,
+            "attack": 15, "defense": 8, "speed": 10, "accuracy": 95,
+            "xpReward": 50,
+            "goldMin": 25, "goldMax": 50,
+            "droprolls" : 2,
+            "nothingChance": 0.2,
+            "drops": [
+                { "itemId": "epee", "weight": 25, "minQty": 1, "maxQty": 1 },
+                { "itemId": "armure", "weight": 25, "minQty": 1, "maxQty": 1 }
+            ]
+        }
+    ]
+
+}

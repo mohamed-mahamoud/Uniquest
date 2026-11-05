@@ -11,13 +11,12 @@ public class MusicPlayer : MonoBehaviour
 
     private AudioSource audioSource;
 
+    // Volume actuel de la musique (utilisé par OptionManager)
+    public float Volume => audioSource.volume;
+
     private void Awake()
     {
-        if (Instance != null)
-        {
-            Destroy(gameObject);
-            return;
-        }
+        if (Instance != null) { Destroy(gameObject); return; }
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
@@ -28,10 +27,17 @@ public class MusicPlayer : MonoBehaviour
         if (!audioSource.isPlaying) audioSource.Play();
     }
 
-    public void SetVolume(float value)
+    // Change le volume en direct, sans l'enregistrer
+    public void Preview(float value) => audioSource.volume = value;
+
+    // Applique et enregistre définitivement (bouton SAVE)
+    public void Save(float value)
     {
         audioSource.volume = value;
         PlayerPrefs.SetFloat(VolumeKey, value);
         PlayerPrefs.Save();
     }
+
+    // Revient à la dernière valeur enregistrée (bouton RETOUR)
+    public void ResetToSaved() => audioSource.volume = SavedVolume;
 }
