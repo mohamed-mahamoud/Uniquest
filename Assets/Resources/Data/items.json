@@ -1,0 +1,67 @@
+{
+   "items": [
+    {
+        "id": "1",
+        "name": "Potion de soin",
+        "type": "consommable",
+        "rarity": "Common",
+        "sprite": "potion",
+        "description": "Rend des PV. Vendue par le marchand. ou dropée sur les monstres.",
+        "shopOnly": true,
+        "price": 25,
+        "hpMin": 30, "hpMax": 30
+    },
+    {
+        "id": "2",
+        "name": "Épée runique",
+        "type": "Weapon",
+        "rarity": "Common",
+        "sprite": "epee",
+        "description": "L'épée de départ du héros.",
+        "shopOnly": false,
+        "startingGear": true,
+        "price": 0,
+        "attackMin": 8, "attackMax": 8,
+        "critMin": 0.05, "critMax": 0.05
+    },
+    {
+      "id": "3",
+      "name": "Bouclier gravé",
+      "type": "Shield",
+      "rarity": "Uncommon",
+      "sprite": "bouclier",
+      "description": "Protège contre les coups physiques.",
+      "shopOnly": false,
+      "price": 90,
+      "defenseMin": 4, "defenseMax": 10,
+      "speedMin": -2, "speedMax": 0
+    },
+    {
+      "id": "4",
+      "name": "Anneau d'os",
+      "type": "Ring",
+      "rarity": "Rare",
+      "sprite": "anneau",
+      "description": "Un anneau sculpté dans un crâne de dragon.",
+      "shopOnly": false,
+      "price": 100,
+      "speedMin": 2, "speedMax": 6,
+      "critMin": 0.02, "critMax": 0.06
+    },
+    {
+      "id": "5",
+      "name": "Amulette du démon",
+      "type": "Amulet",
+      "rarity": "Epic",
+      "sprite": "amulette",
+      "description": "Une aura sombre en émane.",
+      "shopOnly": false,
+      "price": 200,
+      "hpMin": 15, "hpMax": 40,
+      "attackMin": 2, "attackMax": 6,
+      "defenseMin": 2, "defenseMax": 6
+    }
+]
+}
+    
+ 

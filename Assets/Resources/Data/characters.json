@@ -1,0 +1,89 @@
+{
+    "characters": [
+        {
+            "id": "hero",
+            "name": "Heros",
+            "sprite": "hero_sprite",
+            "isHero": true,
+            "joinLevel": 1,
+            "role": "Guerrier",
+            "hp": 60, "mp": 30,
+            "attack": 10, "defense": 6, "magicAttack": 3, "magicDefense": 3,
+            "speed": 8, "accuracy": 90,
+            "growth": { "hp": 8, "mp": 3, "attack": 2, "defense": 1.5, "magicAttack": 0.5, "magicDefense": 1, "speed": 1 },
+            "abilityIds": [
+                "slash", "bleeding_strike", "boost_attack",
+                "hero_power_strike", "hero_guard_stance", "hero_second_wind",
+                "hero_piercing_thrust", "hero_battle_cry", "hero_final_blow"
+            ]
+        },
+        {
+            "id": "lyra",
+            "name": "Lyra",
+            "sprite": "lyra_sprite",
+            "isHero": false,
+            "joinLevel": 1,
+            "role": "Archere",
+            "hp": 45, "mp": 35,
+            "attack": 11, "defense": 4, "magicAttack": 4, "magicDefense": 4,
+            "speed": 12, "accuracy": 98,
+            "growth": { "hp": 6, "mp": 3, "attack": 2, "defense": 1, "magicAttack": 0.5, "magicDefense": 1, "speed": 1.5 },
+            "abilityIds": [
+                "lyra_precise_shot", "lyra_lynx_eye", "lyra_hobbling_shot",
+                "lyra_poison_arrow", "lyra_stunning_shot"
+            ]
+        },
+        {
+            "id": "brun",
+            "name": "Brun",
+            "sprite": "brun_sprite",
+            "isHero": false,
+            "joinLevel": 5,
+            "role": "Tank",
+            "hp": 90, "mp": 25,
+            "attack": 9, "defense": 12, "magicAttack": 2, "magicDefense": 7,
+            "speed": 4, "accuracy": 85,
+            "growth": { "hp": 11, "mp": 2, "attack": 1.5, "defense": 2, "magicAttack": 0.3, "magicDefense": 1.5, "speed": 0.5 },
+            "abilityIds": [
+                "slash", "brun_shield_bash", "brun_defensive_stance",
+                "brun_taunting_roar", "brun_iron_wall"
+            ]
+        },
+        {
+            "id": "hermit",
+            "name": "L'Ermite",
+            "sprite": "hermit_sprite",
+            "isHero": false,
+            "joinLevel": 10,
+            "role": "Mage maudit",
+            "hp": 70, "mp": 80,
+            "attack": 6, "defense": 4, "magicAttack": 20, "magicDefense": 8,
+            "speed": 7, "accuracy": 92,
+            "growth": { "hp": 6, "mp": 6, "attack": 0.5, "defense": 0.8, "magicAttack": 2.5, "magicDefense": 1.5, "speed": 0.8 },
+            "abilityIds": [
+                "fireball",
+                "hermit_cursed_blast", "hermit_life_siphon", "hermit_creeping_curse",
+                "hermit_soul_burn", "hermit_veil_of_weakness", "hermit_mind_fog",
+                "hermit_blood_hex", "hermit_dark_pact", "hermit_storm_curse",
+                "hermit_black_plague"
+            ]
+        },
+        {
+            "id": "maelys",
+            "name": "Maelys",
+            "sprite": "maelys_sprite",
+            "isHero": false,
+            "joinLevel": 15,
+            "role": "Soigneuse",
+            "hp": 80, "mp": 90,
+            "attack": 5, "defense": 6, "magicAttack": 16, "magicDefense": 12,
+            "speed": 8, "accuracy": 95,
+            "growth": { "hp": 7, "mp": 6, "attack": 0.5, "defense": 1, "magicAttack": 2, "magicDefense": 2, "speed": 1 },
+            "abilityIds": [
+                "heal",
+                "maelys_holy_heal", "maelys_blessing_strength", "maelys_blessing_protection",
+                "maelys_purifying_light", "maelys_radiant_smite"
+            ]
+        }
+    ]
+}
